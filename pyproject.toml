@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "agy-claude-crash-guard-kit"
-version = "2.1.0"
+version = "2.1.1"
 description = "PreToolUse Multimodal Crash Firewall, Post-Edit Verification Gate & Desktop-to-IDE Session Sync for Antigravity and Claude Code"
 readme = "README.md"
 license = { text = "MIT" }
@@ -25,3 +25,9 @@ agy-crash-guard-install = "install:main"
 
 [tool.setuptools]
 py-modules = ["crash_guard", "session_sync", "install"]
+
+[project.urls]
+Homepage = "https://jashory.github.io/agy-claude-crash-guard-kit/"
+Repository = "https://github.com/jashory/agy-claude-crash-guard-kit"
+Issues = "https://github.com/jashory/agy-claude-crash-guard-kit/issues"
+"Organization" = "https://visionflowgroup.com/"
